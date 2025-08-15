@@ -1,0 +1,82 @@
+/* Define a fonte, cor, cor de fundo e texto do corpo da página */
+body {
+    font-family: 'Poppins', sans-serif; /* Fonte principal da página */
+    background-color: #0a0a0a; /* Fundo preto */
+    color: #e0e0e0;  /* Cor do texto branco */
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove padding padrão */
+}
+
+/* Define o estilo para o container de cada projeto */
+.portfolio-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background-color: #101820;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 162, 255, 0.3);
+    text-align: center;
+}
+
+/* Estilo aplicado para o título de cada projeto */
+.portfolio-container h1 {
+    color: #00a2ff;
+    margin-bottom: 15px;
+}
+
+/* Estilo aplicado para a descrição de cada projeto */
+.descricao {
+    font-size: 1.5em;
+    color: #cfd8dc;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Estilo da imagem de cada projeto */
+.print-projeto {
+    max-width: 90%;
+    border: 2px solid #00a2ff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Estilo do botão com o link para o GitHub */
+.botao-github {
+    background-color: #00a2ff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+
+/* Efeito de hover no botão do GitHub */
+.botao-github:hover {
+    background-color: #007bbf;
+}
+
+/* Botão Voltar ao Menu */
+.voltar-container {
+    text-align: center; /* Centraliza o botão */
+    margin-top: 40px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: #00a2ff;
+    color: #101820;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao-voltar:hover {
+    background-color: #007bbf;
+    color: #ffffff;
+}

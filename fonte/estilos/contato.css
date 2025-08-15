@@ -1,0 +1,162 @@
+/* Estilo do Corpo da Página */
+body {
+    font-family: 'Poppins', sans-serif; /* Fonte principal */
+    background-color: #0a0a0a; /* Fundo preto */
+    color: #e0e0e0; /* Cor do texto branco */
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove padding padrão */
+    line-height: 1.7; /* Espaçamento entre linhas */
+    font-size: 18px; /* Tamanho base da fonte */
+}
+
+/* Containers Principais */
+.portfolio-container, body > section {
+    max-width: 800px; /* Largura máxima do container */
+    margin: 50px auto;  /* Centraliza horizontalmente e dá margem superior/inferior */
+    padding: 25px; /* Espaçamento interno */
+    background-color: #101820; /* Fundo do container */
+    border-radius: 12px; /* Bordas arredondadas */
+    box-shadow: 0 0 20px rgba(0, 162, 255, 0.3); /* Sombra azul */
+}
+
+/* Títulos */
+h1 {
+    text-align: center; /* Centraliza o título */
+    font-size: 3em; /* Tamanho do título principal */
+    color: #00a2ff;
+    margin-bottom: 25px; /* Espaço abaixo do título */
+}
+
+h2 {
+    font-size: 2em; /* Tamanho do subtítulo */
+    color: #00a2ff;
+    margin-bottom: 15px; /* Espaço abaixo do subtítulo */
+}
+
+/* Parágrafos e Texto */
+p, .descricao {
+    font-size: 1.5em; /* Tamanho do texto */
+    color: #cfd8dc;
+    margin-bottom: 20px; /* Espaço abaixo do parágrafo */
+}
+
+/* Imagens de Projetos e Logos */
+.print-projeto, .logo {
+    max-width: 100%; /* Largura máxima 100% do container */
+    height: auto; /* Mantém proporção */
+    border: 2px solid #00a2ff; /* Borda azul */
+    border-radius: 8px; /* Bordas arredondadas */
+    margin-bottom: 20px; /* Espaço abaixo da imagem */
+}
+
+/* Botões */
+.botao-github, form button {
+    background-color: #00a2ff; /* Fundo azul */
+    color: white; /* Texto branco */
+    padding: 12px 20px; /* Espaçamento interno */
+    border-radius: 8px; /* Bordas arredondadas */
+    text-decoration: none; /* Remove sublinhado */
+    font-weight: bold; /* Negrito */
+    font-size: 1.2em;
+    transition: 0.3s; /* Suaviza efeito de hover */
+    cursor: pointer; /* Cursor tipo mãozinha */
+    display: inline-block;
+}
+
+.botao-github:hover, form button:hover {
+    background-color: #007bbf; /* Azul mais escuro ao passar o mouse */
+}
+
+/* Formulário de Contato */
+form {
+    display: grid; /* Grid para organizar campos */
+    gap: 15px; /* Espaçamento entre campos */
+    padding: 20px; /* Espaçamento interno */
+    background-color: #101820; /* Cor de fundo do formulário */
+    border-radius: 12px; /* Bordas arredondadas */
+    box-shadow: 0 0 15px rgba(0, 162, 255, 0.3); /* Sombra azul */
+}
+
+form label {
+    font-size: 1.2em; /* Tamanho do texto do label */
+    color: #00a2ff;
+}
+
+form input,
+form textarea {
+    width: 100%; /* Ocupa toda largura do container */
+    padding: 10px; /* Espaçamento interno */
+    border: 2px solid #00a2ff; /* Borda azul */
+    border-radius: 8px; /* Bordas arredondadas */
+    background-color: #1a1a1a; /* Fundo do campo */
+    color: #e0e0e0; /* Texto branco */
+    font-size: 1em;
+    resize: vertical; /* Permite redimensionar a altura do textarea */
+}
+
+form textarea {
+    min-height: 120px; /* Altura mínima */
+}
+
+/* Seção Formação */
+.formacao {
+    display: flex; /* Flexbox horizontal */
+    align-items: center;
+    gap: 20px; /* Espaçamento entre logo e descrição */
+    flex-wrap: wrap; /* Quebra em telas pequenas */
+}
+
+.formacao .descricao {
+    flex: 1 1 60%; /* Ocupa 60% do espaço, mas pode diminuir */
+    min-width: 250px; /* Largura mínima para responsividade */
+}
+
+.formacao .logo {
+    flex: 0 0 120px;
+    max-width: 100%;
+    object-fit: contain; /* Mantém proporção */
+    border-radius: 8px;
+}
+
+/* =============================
+   Responsividade
+============================= */
+@media (max-width: 768px) {
+    h1 { font-size: 2.2em; }
+    h2 { font-size: 1.5em; }
+    p, .descricao { font-size: 1.2em; }
+    .formacao { flex-direction: column; align-items: flex-start; }
+    .formacao .logo { margin-bottom: 15px; }
+}
+
+/* Detalhes visuais */
+.portfolio-container:hover {
+    box-shadow: 0 0 25px rgba(0, 162, 255, 0.5); /* Sombra ao passar o mouse */
+    transform: translateY(-5px); /* Levanta o container */
+    transition: 0.3s; /* Suaviza animação */
+}
+
+a { text-decoration: none; } /* Remove sublinhado de todos os links */
+
+/* Botão Voltar ao Menu */
+.voltar-container {
+    text-align: center; /* Centraliza o botão */
+    margin-top: 40px; /* Espaçamento acima do botão */
+}
+
+.botao-voltar {
+    display: inline-block;  /* Para aplicar padding */
+    padding: 15px 25px; /* Espaçamento interno */
+    background-color: #00a2ff;
+    color: #101820;
+    text-decoration: none;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.botao-voltar:hover {
+    background-color: #007bbf;
+    color: #ffffff;
+}

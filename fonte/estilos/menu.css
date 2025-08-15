@@ -1,0 +1,84 @@
+/* Edição do estilo do body e html */
+body, html {
+    height: 100%; /* Ocupa toda a altura da tela */
+    margin: 0; /* Remove as margens */
+    font-family: 'Poppins', sans-serif; /* Fonte */
+    background-color: #101820; /* Cor de fundo preto da página */
+    display: flex; /* Flexbox para centralizar conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+/* Container central */
+.menu-container {
+    display: flex; /* Flexbox vertical */
+    flex-direction: column; /* Itens organizados em coluna */
+    justify-content: center; 
+    align-items: center;
+    gap: 40px; /* Espaço entre título e links */
+    width: 100%;
+    max-width: 800px; /* Largura máxima do container */
+    padding: 50px 20px; /* Espaçamento interno */
+    background-color: #0a0a0a;
+    border-radius: 20px; /* Bordas arredondadas */
+    box-shadow: 0 0 30px rgba(0, 162, 255, 0.5); /* Sombra azul */
+}
+
+/* Título do menu */
+.menu-container h1 {
+    color: #00a2ff; /* Cor azul */
+    font-size: 4em; /* Tamanho grande para destaque */
+    margin-bottom: 50px; /* Espaçamento abaixo do título */
+    text-align: center; /* Centraliza o texto */
+}
+
+/* Lista de links do menu */
+.menu-container nav ul {
+    list-style: none; /* Remove marcadores */
+    display: flex;
+    flex-direction: column; /* Coluna vertical */
+    gap: 50px; /* Espaçamento entre os links */
+    padding: 0; /* Remove padding padrão */
+    margin: 0; /* Remove margin padrão */
+    width: 100%;
+    align-items: center; /* Centraliza */
+}
+
+/* Cada link do menu */
+.menu-container nav ul li a {
+    color: #e0e0e0;
+    text-decoration: none; /* Remove sublinhado */
+    font-size: 2em; /* Tamanho dos links */
+    padding: 20px 40px; /* Espaçamento interno */
+    border-radius: 12px; /* Bordas arredondadas */
+    border: 2px solid #00a2ff; /* Borda azul */
+    transition: 0.3s; /* Animação suave para hover */
+    text-align: center;
+    width: 80%; /* Ocupa grande parte do container */
+    max-width: 500px; /* Largura máxima */
+    opacity: 0; /* inicia invisível (JavaScript) */
+    transform: translateY(50px); /* deslocamento de 50px para baixo */
+}
+
+/* Efeito hover ao passar o cursor do mouse por cima */
+.menu-container nav ul li a:hover {
+    background-color: #00a2ff; /* Fundo azul ao passar o mouse */
+    color: #101820;
+    box-shadow: 0 0 15px #00a2ff; /* Sombra azul*/
+}
+
+/* Responsividade para telas menores que 768px, como celulares */
+@media (max-width: 768px) {
+    .menu-container h1 {
+        font-size: 3em; /* Ajusta tamanho do título */
+        margin-bottom: 30px; /* Ajusta espaçamento */
+    }
+
+    .menu-container nav ul li a {
+        font-size: 1.8em; /* Ajusta tamanho do link */
+        padding: 15px 25px; /* Ajusta padding */
+        width: 90%; /* Links ocupam mais largura no celular*/
+    }
+}
+
+

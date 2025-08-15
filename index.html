@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cauã Araujo de Andrade</title>
+    <!-- link para o CSS (menu.css)-->
+    <!-- Link para o CSS do menu -->
+    <link rel="stylesheet" href="fonte/estilos/menu.css">
+</head>
+<body>
+   <header>
+    <!-- container central -->
+    <div class="menu-container">
+        <!-- Titulo principal do menu-->
+        <h1>Engenheiro de Software</h1>
+        <nav>
+            <ul>
+                <!-- Lista de link para as 4 páginas-->
+                <li><a href="fonte/paginas/sobre.html">Sobre Mim</a></li>
+                <li><a href="fonte/paginas/formacao.html">Formação</a></li>
+                <li><a href="fonte/paginas/portfolio.html">Portfólio</a></li>
+                <li><a href="fonte/paginas/contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+  </header>
+
+  <!-- JavaScript utilizado para animação dos links do menu-->
+  <script>
+    // Seleciona todos os links do menu
+    const menuLinks = document.querySelectorAll('.menu-container nav ul li a');
+
+    // Aplica efeito de entrada, que vai progredindo
+    menuLinks.forEach((link, index) => {
+      setTimeout(() => {
+        link.style.opacity = 1; // Torna o link visível
+        link.style.transform = 'translateY(0)'; // Move para posição original
+      }, index * 200); // 200ms de diferença entre cada link
+    });
+  </script>
+
+</body>
+</html>
